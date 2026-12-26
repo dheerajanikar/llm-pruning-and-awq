@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "memory_01",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "In what year was the Treaty of Tordesillas signed?",
+    "choices": {
+      "A": "1519",
+      "B": "1453",
+      "C": "1492",
+      "D": "1494"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_02",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "The Thirty Years' War began in which year?",
+    "choices": {
+      "A": "1618",
+      "B": "1648",
+      "C": "1630",
+      "D": "1600"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_03",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "Which treaty ended the Thirty Years' War in 1648?",
+    "choices": {
+      "A": "Treaty of Utrecht",
+      "B": "Peace of Augsburg",
+      "C": "Peace of Westphalia",
+      "D": "Treaty of Paris"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_04",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "The Peloponnesian War was fought between Athens and which other Greek city-state?",
+    "choices": {
+      "A": "Thebes",
+      "B": "Corinth",
+      "C": "Argos",
+      "D": "Sparta"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_05",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "The Punic Wars were fought between Rome and which rival power?",
+    "choices": {
+      "A": "Greece",
+      "B": "Persia",
+      "C": "Carthage",
+      "D": "Egypt"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_06",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "The Battle of Actium in 31 BC was a decisive victory for Octavian over which opponents?",
+    "choices": {
+      "A": "Brutus and Cassius",
+      "B": "Mark Antony and Cleopatra",
+      "C": "Hannibal and Hasdrubal",
+      "D": "Pompey and Crassus"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_07",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "Which treaty ended the First Opium War between Britain and China in 1842?",
+    "choices": {
+      "A": "Treaty of Nanking",
+      "B": "Treaty of Tientsin",
+      "C": "Treaty of Shimonoseki",
+      "D": "Treaty of Peking"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_08",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "In what year was the Battle of Midway fought?",
+    "choices": {
+      "A": "1941",
+      "B": "1943",
+      "C": "1944",
+      "D": "1942"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_09",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "The Battle of Agincourt in 1415 was fought during which war?",
+    "choices": {
+      "A": "The Hundred Years' War",
+      "B": "The Wars of the Roses",
+      "C": "The Seven Years' War",
+      "D": "The Thirty Years' War"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_10",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "The Congress of Vienna, which redrew Europe after the Napoleonic Wars, concluded in which year?",
+    "choices": {
+      "A": "1815",
+      "B": "1805",
+      "C": "1812",
+      "D": "1821"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_11",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "Which English king was defeated by William the Conqueror at the Battle of Hastings?",
+    "choices": {
+      "A": "Henry I",
+      "B": "William II",
+      "C": "Harold II",
+      "D": "Edward the Confessor"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_12",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "The Battle of Tours in 732 was won by which Frankish leader?",
+    "choices": {
+      "A": "Clovis I",
+      "B": "Charles Martel",
+      "C": "Charlemagne",
+      "D": "Pepin the Short"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_13",
+    "track": "memory",
+    "category": "wars_history",
+    "question": "In what year did the Byzantine capital Constantinople fall to the Ottoman Empire?",
+    "choices": {
+      "A": "1389",
+      "B": "1492",
+      "C": "1453",
+      "D": "1204"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_14",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Kazakhstan?",
+    "choices": {
+      "A": "Almaty",
+      "B": "Astana",
+      "C": "Karaganda",
+      "D": "Shymkent"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_15",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Tanzania?",
+    "choices": {
+      "A": "Arusha",
+      "B": "Dodoma",
+      "C": "Dar es Salaam",
+      "D": "Mwanza"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_16",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Myanmar?",
+    "choices": {
+      "A": "Yangon",
+      "B": "Mandalay",
+      "C": "Bago",
+      "D": "Naypyidaw"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_17",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Ivory Coast (Cote d'Ivoire)?",
+    "choices": {
+      "A": "Yamoussoukro",
+      "B": "Bouake",
+      "C": "Daloa",
+      "D": "Abidjan"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_18",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Bhutan?",
+    "choices": {
+      "A": "Phuntsholing",
+      "B": "Paro",
+      "C": "Thimphu",
+      "D": "Punakha"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_19",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Laos?",
+    "choices": {
+      "A": "Savannakhet",
+      "B": "Luang Prabang",
+      "C": "Vientiane",
+      "D": "Pakse"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_20",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Liechtenstein?",
+    "choices": {
+      "A": "Balzers",
+      "B": "Schaan",
+      "C": "Triesen",
+      "D": "Vaduz"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_21",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Mongolia?",
+    "choices": {
+      "A": "Choibalsan",
+      "B": "Erdenet",
+      "C": "Darkhan",
+      "D": "Ulaanbaatar"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_22",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Eritrea?",
+    "choices": {
+      "A": "Asmara",
+      "B": "Massawa",
+      "C": "Assab",
+      "D": "Keren"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_23",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Burkina Faso?",
+    "choices": {
+      "A": "Bobo-Dioulasso",
+      "B": "Ouagadougou",
+      "C": "Koudougou",
+      "D": "Banfora"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_24",
+    "track": "memory",
+    "category": "geography",
+    "question": "What is the capital of Slovenia?",
+    "choices": {
+      "A": "Kranj",
+      "B": "Ljubljana",
+      "C": "Celje",
+      "D": "Maribor"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_25",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Who painted 'The Night Watch'?",
+    "choices": {
+      "A": "Frans Hals",
+      "B": "Peter Paul Rubens",
+      "C": "Johannes Vermeer",
+      "D": "Rembrandt"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_26",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Who painted 'Guernica'?",
+    "choices": {
+      "A": "Pablo Picasso",
+      "B": "Joan Miro",
+      "C": "Salvador Dali",
+      "D": "Francisco Goya"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_27",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Who painted 'The Birth of Venus'?",
+    "choices": {
+      "A": "Michelangelo",
+      "B": "Raphael",
+      "C": "Titian",
+      "D": "Sandro Botticelli"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_28",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "The Terracotta Army was built for the tomb of which Chinese emperor?",
+    "choices": {
+      "A": "Tang Taizong",
+      "B": "Kublai Khan",
+      "C": "Qin Shi Huang",
+      "D": "Emperor Wu of Han"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_29",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "The Minoan civilization was centered on which island?",
+    "choices": {
+      "A": "Crete",
+      "B": "Cyprus",
+      "C": "Sicily",
+      "D": "Rhodes"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_30",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Who deciphered Linear B, the script of Mycenaean Greece?",
+    "choices": {
+      "A": "Arthur Evans",
+      "B": "Jean-Francois Champollion",
+      "C": "Michael Ventris",
+      "D": "Henry Rawlinson"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_31",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "The Rosetta Stone bears inscriptions in ancient Egyptian hieroglyphs, Demotic, and which other script?",
+    "choices": {
+      "A": "Latin",
+      "B": "Coptic",
+      "C": "Aramaic",
+      "D": "Ancient Greek"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_32",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Who wrote the novel 'Don Quixote'?",
+    "choices": {
+      "A": "Miguel de Cervantes",
+      "B": "Federico Garcia Lorca",
+      "C": "Francisco de Quevedo",
+      "D": "Lope de Vega"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_33",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Tang sancai ('three-colour') glazed pottery was produced during which Chinese dynasty?",
+    "choices": {
+      "A": "Tang dynasty",
+      "B": "Han dynasty",
+      "C": "Ming dynasty",
+      "D": "Song dynasty"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_34",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Which ancient culture of Mesoamerica is known for carving colossal stone heads?",
+    "choices": {
+      "A": "The Zapotec",
+      "B": "The Maya",
+      "C": "The Olmec",
+      "D": "The Toltec"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_35",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Delftware is a type of tin-glazed earthenware named after a city in which country?",
+    "choices": {
+      "A": "Germany",
+      "B": "The Netherlands",
+      "C": "Belgium",
+      "D": "Denmark"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_36",
+    "track": "memory",
+    "category": "art_literature_ancient",
+    "question": "Jasperware, a matte unglazed stoneware often blue with white relief figures, was developed by which English potter?",
+    "choices": {
+      "A": "Josiah Spode",
+      "B": "Thomas Minton",
+      "C": "Josiah Wedgwood",
+      "D": "William Duesbury"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_37",
+    "track": "memory",
+    "category": "figures",
+    "question": "Who was the first person to receive the Nobel Prize in Literature, in 1901?",
+    "choices": {
+      "A": "Sully Prudhomme",
+      "B": "Maurice Maeterlinck",
+      "C": "Rudyard Kipling",
+      "D": "Rabindranath Tagore"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_38",
+    "track": "memory",
+    "category": "figures",
+    "question": "Who received the Nobel Prize in Physics in 1921 for his discovery of the law of the photoelectric effect?",
+    "choices": {
+      "A": "Max Planck",
+      "B": "Robert Millikan",
+      "C": "Albert Einstein",
+      "D": "Niels Bohr"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "memory_39",
+    "track": "memory",
+    "category": "figures",
+    "question": "Who shared the 1903 Nobel Prize in Physics with Pierre and Marie Curie?",
+    "choices": {
+      "A": "J. J. Thomson",
+      "B": "Henri Becquerel",
+      "C": "Ernest Rutherford",
+      "D": "Wilhelm Rontgen"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_40",
+    "track": "memory",
+    "category": "figures",
+    "question": "Who was the first woman to win the Nobel Prize in Physics?",
+    "choices": {
+      "A": "Marie Curie",
+      "B": "Lise Meitner",
+      "C": "Donna Strickland",
+      "D": "Maria Goeppert Mayer"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "memory_41",
+    "track": "memory",
+    "category": "figures",
+    "question": "Rosalind Franklin is best known for producing X-ray images that helped reveal the structure of which molecule?",
+    "choices": {
+      "A": "Hemoglobin",
+      "B": "DNA",
+      "C": "Insulin",
+      "D": "RNA polymerase"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_42",
+    "track": "memory",
+    "category": "figures",
+    "question": "Who was the first Secretary-General of the United Nations?",
+    "choices": {
+      "A": "Kurt Waldheim",
+      "B": "Trygve Lie",
+      "C": "U Thant",
+      "D": "Dag Hammarskjold"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_43",
+    "track": "memory",
+    "category": "figures",
+    "question": "Which Holy Roman Emperor was crowned by Pope Leo III on Christmas Day in the year 800?",
+    "choices": {
+      "A": "Otto I",
+      "B": "Frederick Barbarossa",
+      "C": "Charles V",
+      "D": "Charlemagne"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_44",
+    "track": "memory",
+    "category": "figures",
+    "question": "Who was the longest-reigning British monarch before Queen Elizabeth II?",
+    "choices": {
+      "A": "George III",
+      "B": "Henry III",
+      "C": "Edward III",
+      "D": "Queen Victoria"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_45",
+    "track": "memory",
+    "category": "figures",
+    "question": "Who was the first Emperor of Rome?",
+    "choices": {
+      "A": "Julius Caesar",
+      "B": "Tiberius",
+      "C": "Nero",
+      "D": "Augustus"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "memory_46",
+    "track": "memory",
+    "category": "figures",
+    "question": "Which scientist won the Nobel Prize in Physics twice, in 1956 and in 1972?",
+    "choices": {
+      "A": "Frederick Sanger",
+      "B": "John Bardeen",
+      "C": "Marie Curie",
+      "D": "Linus Pauling"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_47",
+    "track": "memory",
+    "category": "figures",
+    "question": "Linus Pauling won the Nobel Prize in Chemistry and which other Nobel Prize?",
+    "choices": {
+      "A": "Nobel Prize in Literature",
+      "B": "Nobel Peace Prize",
+      "C": "Nobel Prize in Physics",
+      "D": "Nobel Prize in Physiology or Medicine"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "memory_48",
+    "track": "memory",
+    "category": "figures",
+    "question": "Which queen of ancient Egypt was the last active ruler of the Ptolemaic Kingdom?",
+    "choices": {
+      "A": "Hatshepsut",
+      "B": "Nefertiti",
+      "C": "Cleopatra VII",
+      "D": "Arsinoe II"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_01",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nx = [1, 2, 3, 4]\nprint(x[1:3])\n",
+    "choices": {
+      "A": "[2, 3, 4]",
+      "B": "[1, 2]",
+      "C": "[2, 3]",
+      "D": "[1, 2, 3]"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_02",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint(len(\"hello\"))\n",
+    "choices": {
+      "A": "5",
+      "B": "1",
+      "C": "6",
+      "D": "4"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_03",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\ns = 0\nfor i in range(4):\n    s += i\nprint(s)\n",
+    "choices": {
+      "A": "6",
+      "B": "4",
+      "C": "10",
+      "D": "3"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_04",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nd = {\"a\": 1, \"b\": 2}\nd[\"a\"] = 5\nprint(d[\"a\"])\n",
+    "choices": {
+      "A": "6",
+      "B": "2",
+      "C": "1",
+      "D": "5"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_05",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint(\"abc\"[::-1])\n",
+    "choices": {
+      "A": "abc",
+      "B": "cba",
+      "C": "cab",
+      "D": "bac"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_06",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\na = [1, 2]\na.append(3)\nprint(len(a))\n",
+    "choices": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_07",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\ndef f(x):\n    return x * 2\nprint(f(3) + f(1))\n",
+    "choices": {
+      "A": "6",
+      "B": "8",
+      "C": "7",
+      "D": "4"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_08",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nx = 7\nif x > 5:\n    print(\"yes\")\nelse:\n    print(\"no\")\n",
+    "choices": {
+      "A": "no",
+      "B": "None",
+      "C": "7",
+      "D": "yes"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_09",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint(2 ** 3)\n",
+    "choices": {
+      "A": "5",
+      "B": "8",
+      "C": "9",
+      "D": "6"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_10",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nnums = [3, 1, 2]\nnums.sort()\nprint(nums[0])\n",
+    "choices": {
+      "A": "0",
+      "B": "3",
+      "C": "2",
+      "D": "1"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_11",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint(list(range(2, 6)))\n",
+    "choices": {
+      "A": "[2, 3, 4, 5]",
+      "B": "[2, 4]",
+      "C": "[1, 2, 3, 4, 5]",
+      "D": "[2, 3, 4, 5, 6]"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_12",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nx = [10, 20, 30]\nprint(x[-1])\n",
+    "choices": {
+      "A": "20",
+      "B": "-1",
+      "C": "30",
+      "D": "10"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_13",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\ns = \"a,b,c\"\nprint(s.split(\",\")[1])\n",
+    "choices": {
+      "A": "c",
+      "B": "a",
+      "C": "a,b",
+      "D": "b"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_14",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\ntotal = 1\nfor i in range(1, 4):\n    total *= i\nprint(total)\n",
+    "choices": {
+      "A": "4",
+      "B": "3",
+      "C": "6",
+      "D": "24"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_15",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint(bool([]))\n",
+    "choices": {
+      "A": "[]",
+      "B": "None",
+      "C": "True",
+      "D": "False"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_16",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\na = {1, 2, 2, 3}\nprint(len(a))\n",
+    "choices": {
+      "A": "3",
+      "B": "4",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_17",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint(7 // 2)\n",
+    "choices": {
+      "A": "2",
+      "B": "4",
+      "C": "3.5",
+      "D": "3"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_18",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint(17 % 5)\n",
+    "choices": {
+      "A": "2",
+      "B": "3",
+      "C": "5",
+      "D": "1"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_19",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nwords = [\"cat\", \"dog\", \"bird\"]\nprint(words[1].upper())\n",
+    "choices": {
+      "A": "CAT",
+      "B": "dog",
+      "C": "BIRD",
+      "D": "DOG"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_20",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nx = 3\nx += 4\nx *= 2\nprint(x)\n",
+    "choices": {
+      "A": "7",
+      "B": "10",
+      "C": "14",
+      "D": "11"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_21",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\ndef greet(name=\"world\"):\n    return \"hi \" + name\nprint(greet())\n",
+    "choices": {
+      "A": "hi world",
+      "B": "hi",
+      "C": "hi name",
+      "D": "world"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_22",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nprint([i * i for i in range(4)])\n",
+    "choices": {
+      "A": "[1, 4, 9]",
+      "B": "[1, 4, 9, 16]",
+      "C": "[0, 1, 4, 9]",
+      "D": "[0, 1, 2, 3]"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_23",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\nd = {\"x\": 10, \"y\": 20}\nprint(d.get(\"z\", 0))\n",
+    "choices": {
+      "A": "20",
+      "B": "0",
+      "C": "None",
+      "D": "KeyError"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_24",
+    "track": "computation",
+    "category": "python",
+    "question": "What does this Python code print?\n\ns = \"hello\"\ncount = 0\nfor ch in s:\n    if ch == \"l\":\n        count += 1\nprint(count)\n",
+    "choices": {
+      "A": "3",
+      "B": "5",
+      "C": "2",
+      "D": "1"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_25",
+    "track": "computation",
+    "category": "math",
+    "question": "What is 15% of 80?",
+    "choices": {
+      "A": "10",
+      "B": "12",
+      "C": "8",
+      "D": "15"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_26",
+    "track": "computation",
+    "category": "math",
+    "question": "Solve for x: 2x + 6 = 14.",
+    "choices": {
+      "A": "4",
+      "B": "5",
+      "C": "8",
+      "D": "3"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_27",
+    "track": "computation",
+    "category": "math",
+    "question": "A car travels 60 km in 1.5 hours. What is its average speed?",
+    "choices": {
+      "A": "90 km/h",
+      "B": "45 km/h",
+      "C": "40 km/h",
+      "D": "30 km/h"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_28",
+    "track": "computation",
+    "category": "math",
+    "question": "What is 7 * 8 - 6?",
+    "choices": {
+      "A": "14",
+      "B": "50",
+      "C": "56",
+      "D": "48"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_29",
+    "track": "computation",
+    "category": "math",
+    "question": "A triangle has a base of 10 and a height of 4. What is its area?",
+    "choices": {
+      "A": "20",
+      "B": "40",
+      "C": "14",
+      "D": "24"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_30",
+    "track": "computation",
+    "category": "math",
+    "question": "What is the square root of 144?",
+    "choices": {
+      "A": "16",
+      "B": "12",
+      "C": "72",
+      "D": "14"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_31",
+    "track": "computation",
+    "category": "math",
+    "question": "Solve for x: x / 3 = 9.",
+    "choices": {
+      "A": "27",
+      "B": "6",
+      "C": "12",
+      "D": "3"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_32",
+    "track": "computation",
+    "category": "math",
+    "question": "Force equals mass times acceleration. If the mass is 5 kg and the acceleration is 3 m/s^2, what is the force?",
+    "choices": {
+      "A": "2 N",
+      "B": "8 N",
+      "C": "15 N",
+      "D": "1.67 N"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_33",
+    "track": "computation",
+    "category": "math",
+    "question": "What is 3 to the power of 4?",
+    "choices": {
+      "A": "81",
+      "B": "27",
+      "C": "64",
+      "D": "12"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_34",
+    "track": "computation",
+    "category": "math",
+    "question": "What is the sum of the interior angles of a triangle?",
+    "choices": {
+      "A": "270 degrees",
+      "B": "180 degrees",
+      "C": "360 degrees",
+      "D": "90 degrees"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_35",
+    "track": "computation",
+    "category": "math",
+    "question": "If y = 3x - 2 and x = 4, what is y?",
+    "choices": {
+      "A": "14",
+      "B": "10",
+      "C": "12",
+      "D": "8"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_36",
+    "track": "computation",
+    "category": "math",
+    "question": "What is 25% of 200?",
+    "choices": {
+      "A": "25",
+      "B": "100",
+      "C": "75",
+      "D": "50"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_37",
+    "track": "computation",
+    "category": "math",
+    "question": "Kinetic energy equals (1/2) * m * v^2. If m = 2 kg and v = 3 m/s, what is the kinetic energy?",
+    "choices": {
+      "A": "18 J",
+      "B": "6 J",
+      "C": "3 J",
+      "D": "9 J"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_38",
+    "track": "computation",
+    "category": "math",
+    "question": "What number comes next in the sequence 2, 4, 8, 16, ...?",
+    "choices": {
+      "A": "20",
+      "B": "18",
+      "C": "32",
+      "D": "24"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_39",
+    "track": "computation",
+    "category": "math",
+    "question": "A rectangle is 8 units long and 5 units wide. What is its perimeter?",
+    "choices": {
+      "A": "26",
+      "B": "30",
+      "C": "40",
+      "D": "13"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_40",
+    "track": "computation",
+    "category": "math",
+    "question": "Solve for x: 5x = 45.",
+    "choices": {
+      "A": "40",
+      "B": "5",
+      "C": "9",
+      "D": "8"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_41",
+    "track": "computation",
+    "category": "logic",
+    "question": "All cats are mammals. Tom is a cat. What must be true about Tom?",
+    "choices": {
+      "A": "Nothing can be concluded",
+      "B": "Tom is a mammal",
+      "C": "Tom is not a mammal",
+      "D": "Tom is a reptile"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_42",
+    "track": "computation",
+    "category": "logic",
+    "question": "If it is raining, then the ground is wet. The ground is not wet. What follows?",
+    "choices": {
+      "A": "It is raining",
+      "B": "Nothing follows",
+      "C": "It is not raining",
+      "D": "The ground is wet"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_43",
+    "track": "computation",
+    "category": "logic",
+    "question": "In Boolean logic, what is the value of NOT (True AND False)?",
+    "choices": {
+      "A": "False",
+      "B": "Both True and False",
+      "C": "True",
+      "D": "Undefined"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "computation_44",
+    "track": "computation",
+    "category": "logic",
+    "question": "All bloops are razzies. All razzies are lazzies. What must be true?",
+    "choices": {
+      "A": "No bloops are lazzies",
+      "B": "Some bloops are not razzies",
+      "C": "All lazzies are bloops",
+      "D": "All bloops are lazzies"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_45",
+    "track": "computation",
+    "category": "logic",
+    "question": "If P is True and Q is False, what is the value of (P OR Q)?",
+    "choices": {
+      "A": "Neither",
+      "B": "True",
+      "C": "Undefined",
+      "D": "False"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "computation_46",
+    "track": "computation",
+    "category": "logic",
+    "question": "Exactly one of A and B is true. A is true. What is B?",
+    "choices": {
+      "A": "False",
+      "B": "True",
+      "C": "Both true and false",
+      "D": "Cannot be determined"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "computation_47",
+    "track": "computation",
+    "category": "logic",
+    "question": "No reptiles are mammals. Snakes are reptiles. What must be true about snakes?",
+    "choices": {
+      "A": "Snakes are birds",
+      "B": "Snakes are mammals",
+      "C": "Nothing can be concluded",
+      "D": "Snakes are not mammals"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "computation_48",
+    "track": "computation",
+    "category": "logic",
+    "question": "If P is False and Q is False, what is the value of (P AND Q)?",
+    "choices": {
+      "A": "Undefined",
+      "B": "False",
+      "C": "True",
+      "D": "Both"
+    },
+    "answer": "B"
+  }
+]
