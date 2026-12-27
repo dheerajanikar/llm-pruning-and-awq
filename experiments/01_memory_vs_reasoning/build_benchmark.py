@@ -1,6 +1,11 @@
 
-"""Build the fixed 96-item 4-choice benchmark (48 memory, 48 computation).
-Answer letters are assigned deterministically so each track has exactly 12 A/B/C/D."""
+"""Build a 96-item 4-choice benchmark (48 memory, 48 computation).
+Answer letters are assigned deterministically so each track has exactly 12 A/B/C/D.
+
+The evaluated set is the committed benchmark.json. This script writes
+benchmark_rebuilt.json and leaves benchmark.json unchanged, because the
+current item list differs from the committed file on 4 memory items.
+"""
 import json, random
 from pathlib import Path
 
@@ -223,5 +228,7 @@ bench = assign(MEM, "memory", 20261226) + assign(COMP, "computation", 20261227)
 from collections import Counter
 for t in ["memory", "computation"]:
     print(t, Counter(b["answer"] for b in bench if b["track"] == t), Counter(b["category"] for b in bench if b["track"] == t))
-json.dump(bench, open(HERE / "benchmark.json", "w"), indent=2, ensure_ascii=False)
-print("wrote", len(bench))
+out_path = HERE / "benchmark_rebuilt.json"
+json.dump(bench, open(out_path, "w"), indent=2, ensure_ascii=False)
+print("wrote", len(bench), "items to", out_path)
+print("committed benchmark.json was left unchanged")
