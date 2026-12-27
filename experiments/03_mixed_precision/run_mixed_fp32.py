@@ -73,7 +73,7 @@ MLP = ("gate_proj", "up_proj", "down_proj")
 
 # classify every parameter
 groups = {"attn": [], "early": [], "middle": [], "late": []}  # quantizable linear weights
-kept = []  # BF16: embeddings, norms, biases
+kept = []  # 16-bit kept: embeddings, norms, biases
 for n, p in model.named_parameters():
     if n.startswith("model.layers.") and n.endswith(".weight"):
         li = int(n.split(".")[2]); sub = n.split(".")[3]; nm = n.split(".")[4]
@@ -174,7 +174,7 @@ results = {
         "int8_int4_int3": "symmetric, q in [-qmax, qmax], qmax=2^(b-1)-1 (127/7/3), scale = max|w|/qmax stored as FP16 per group",
         "int2": "asymmetric, q in {0,1,2,3}, scale=(max-min)/3, zero=min, both stored as FP16 per group",
         "kept_bf16": "tied embeddings, all LayerNorm/RMSNorm weights, all biases",
-        "method": "fake quantization: weights dequantized back to BF16 for inference; size is the packed storage size",
+        "method": "fake quantization: weights dequantized back to the FP32 inference dtype; size is the packed storage size",
         "size_units": "MB = bytes / 1e6 (decimal); MiB = bytes / 2^20 also reported",
     },
     "param_counts": {"total": TOTAL, **cnt, "bf16_kept": kept_n},

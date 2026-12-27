@@ -1,5 +1,9 @@
 #!/usr/bin/env python
-"""Faithful-from-scratch AWQ (Lin et al., MLSys 2024) reproduction on Qwen2.5-1.5B-Instruct, FP32 CPU."""
+"""Scaling-only AWQ (Lin et al., MLSys 2024) reproduction on Qwen2.5-1.5B-Instruct, FP32 CPU.
+
+This run searches a per-linear alpha, folds 1/s into the fake-quantized weight,
+skips auto-clip, and does not share scales across q/k/v or gate/up.
+"""
 import json, time, os, math
 from pathlib import Path
 import torch
